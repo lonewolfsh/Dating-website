@@ -1,0 +1,19 @@
+ <h1>Welcome, {{ user }}! 💘</h1>
+
+ 
+import os
+
+@app.route('/')
+def home():
+    print("Current directory:", os.getcwd())
+    print("Templates found:", os.listdir('templates'))
+    return render_template('login.html')
+
+
+# flash msg in login page
+from flask import flash
+
+@app.route("/submit", methods=["POST"])
+def submit():
+    flash("Form submitted successfully!")
+    return redirect(url_for('home'))

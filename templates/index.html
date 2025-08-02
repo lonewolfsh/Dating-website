@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome Page</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style01.css') }}" />
+</head>
+<body>
+  <canvas id="fireworks"></canvas>
+
+  <h1 id="heart-text">Click Here 💖</h1>
+
+  <!-- Corrected Link -->
+  <a href="/home">
+    <button>Enter Site</button>
+  </a>
+
+  <script src="{{ url_for('static', filename='script01.js') }}"></script>
+</body>
+</html>
+

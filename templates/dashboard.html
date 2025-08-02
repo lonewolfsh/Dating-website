@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - CollegeMatch</title>
+  <link rel="stylesheet" href="/static/styledash.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">💘 CollegeMatch</div>
+    <ul class="nav-links">
+      <li><a href="#" onclick="toggleSidebar()">Profile</a></li>
+      <li><a href="#">Friends</a></li>
+      <li><a href="#">Settings</a></li>
+      <li><a href="#">Help</a></li>
+      <li><a href="/logout">Logout</a></li>
+    </ul>
+  </nav>
+
+
+
+    <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h2>👤 My Profile</h2>
+      <span class="close-btn" onclick="toggleSidebar()">&times;</span>
+    </div>
+    <div class="sidebar-content">
+      <p><strong>Name:</strong> Shivam Kumar</p>
+      <p><strong>Gender:</strong> Male</p>
+      <p><strong>Branch:</strong> CSE</p>
+      <button onclick="window.location.href='/edit-profile'" class="edit-btn">✏️ Edit Profile</button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="dashboard">
+    <h1>Welcome to CollegeMatch!</h1>
+    <p>We're here to help you meet like-minded college students and build meaningful connections. 💫</p>
+  </main>
+
+  <script>
+  function toggleSidebar() {
+    document.getElementById('sidebar').classList.toggle('open');
+  }
+</script>
+
+</body>
+</html>

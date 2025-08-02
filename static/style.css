@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ff4081, #00bcd4);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+/* Glowing Container */
+.login-container {
+  background: rgba(252, 0, 235, 0.12);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  animation: fadeIn 1s ease;
+}
+
+/* Title and subtitle */
+.login-container h1 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 26px;
+}
+
+.login-container p {
+  color: #fbd6ff;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.tabs {
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  margin: 0 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: rgb(0, 0, 0);
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tabs button:hover {
+  background: rgb(255, 17, 17);
+  transform: scale(1.05);
+}
+
+/* Forms */
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+  animation: fadeIn 0.5s ease;
+}
+
+input {
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  box-shadow: 0 0 10px rgba(255, 65, 108, 0.6);
+}
+
+/* Submit Buttons */
+button[type="submit"] {
+  background: linear-gradient(135deg, #ff0000, #aaff00);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  transform: scale(1.05);
+}
+
+/* Hidden Form */
+.hidden {
+  display: none;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+select {
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  outline: none;
+  appearance: none;
+  transition: 0.3s ease;
+}
+
+select:focus {
+  box-shadow: 0 0 10px rgba(255, 65, 108, 0.6);
+}
+
+.flash-message {
+  background-color: #ef00c3; /* red for error */
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 0 auto 15px auto;
+  width: fit-content;
+  max-width: 90%;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeOut 3s ease-in-out forwards;
+}
+
+/* Optional: success style if needed later */
+.flash-success {
+  background-color: #4CAF50;
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; display: none; }
+}
+
