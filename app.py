@@ -3,9 +3,9 @@ import sqlite3
 from werkzeug.security import generate_password_hash, check_password_hash
 
 app = Flask(__name__)
-app.secret_key = 'secret123'  # used for session and flash
+app.secret_key = 'secret123'
 
-# ================== DATABASE SETUP ==================
+ #DATABASE 
 
 def init_db():
     conn = sqlite3.connect('database/users.db')
@@ -24,7 +24,7 @@ def init_db():
 
 init_db()
 
-# ================== ROUTES ==================
+# ROUTES 
 
 @app.route('/')
 def entry():
@@ -93,7 +93,7 @@ def logout():
     session.pop('username', None)
     flash("You have been logged out.")
     return redirect(url_for('home'))
-# ================== MAIN ==================
+#  MAIN 
 
 if __name__ == '__main__':
     app.run(debug=True)
